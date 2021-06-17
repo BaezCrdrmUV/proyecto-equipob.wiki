@@ -148,3 +148,27 @@ curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountI
 ```bash
 curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountId=537a412b-e084-474a-a68d-705982b61802'
 ```
+
+### UpdatePassword
+#### Passowrd actualizada
+```bash
+curl --location --request PUT 'http://localhost:4000/account/UpdatePassword' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                        "PasswordId": "d034ddb8-97c5-45e0-9bab-bd46f040f092",
+                        "PasswordString": "RA4",
+                        "OwnerId": "8fa5e2b8-9d8a-444d-9901-81f0b8ad3dbd"
+                    }'
+```
+
+#### No se encuentra el password
+```bash
+curl --location --request PUT 'http://localhost:4000/account/UpdatePassword' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                        "PasswordId": "52374be9-a9a6-4dda-b3d6-4b736b7a9006",
+                        "PasswordString": "RA4",
+                        "OwnerId": "6e879fb7-c573-4d47-928a-ec6d24d6df04"
+                    }'
+```
+
