@@ -1,5 +1,14 @@
+# Pruebas de servicio de cuentas
+## Métodos GET
+### Método GetAccount
+
+```bash
+curl --location --request GET 'http://localhost:4000/account/getAccount'
 ## CU-U-01: Registrar cuenta
 Prueba de registrar cuenta 
+```
+
+
 ```bash
 curl --location --request POST 'http://localhost:4000/account/registerNewAccount' \
 --header 'Content-Type: application/json' \
