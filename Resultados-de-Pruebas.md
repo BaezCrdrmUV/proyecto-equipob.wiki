@@ -1,19 +1,19 @@
 # Pruebas de servicio de cuentas
 ## Métodos GET
 ### Método GetAccount
-
+#### Consultar cuentas sin params
 ```bash
 curl --location --request GET 'http://localhost:4000/account/getAccount'
 
 ```
-
+#### Consultar cuenta con username
 ```bash
 curl --location --request GET 'http://localhost:4000/account/getAccount?username=frews'
 ```
 
 ## Método POST
 ### Login 
-Login con administrador
+#### Login con administrador
 ```bash
 curl --location --request POST 'http://localhost:4000/account/login' \
 --header 'Content-Type: application/json' \
@@ -23,7 +23,7 @@ curl --location --request POST 'http://localhost:4000/account/login' \
 }'
 ```
 
-Login con Usuario
+#### Login con Usuario
 ```bash
 curl --location --request POST 'http://localhost:4000/account/login' \
 --header 'Content-Type: application/json' \
@@ -32,7 +32,7 @@ curl --location --request POST 'http://localhost:4000/account/login' \
                 "PasswordString": "-5118730917"
 }'
 ```
-Passowrd incorrecto
+#### Passowrd incorrecto
 ```bash
 curl --location --request POST 'http://localhost:4000/account/login' \
 --header 'Content-Type: application/json' \
@@ -42,7 +42,7 @@ curl --location --request POST 'http://localhost:4000/account/login' \
 }'
 ```
 
-Usuario no existente
+#### Login con usuario no existente
 ```bash
 curl --location --request POST 'http://localhost:4000/account/login' \
 --header 'Content-Type: application/json' \
