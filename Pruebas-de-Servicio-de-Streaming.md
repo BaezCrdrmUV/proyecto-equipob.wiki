@@ -29,8 +29,7 @@ curl --location --request GET 'http://localhost:4000/streaming/streaming?address
 #### Mostrar imagen valida
 ```bash
 curl --location --request GET 'http://localhost:8083/file/view?path=albumPrueba/gulag.meme&type=.jpg'
-```bash
-
+```
 #### Ver imagen no existente
 ```bash
 curl --location --request GET 'http://localhost:8083/file/view?path=imagenPrueba&type=.jpg'
