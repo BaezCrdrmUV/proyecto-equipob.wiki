@@ -1,4 +1,3 @@
-# Pruebas de servicio de cuentas
 ## Métodos GET
 ### Método GetAccount
 #### Consultar cuentas sin params
