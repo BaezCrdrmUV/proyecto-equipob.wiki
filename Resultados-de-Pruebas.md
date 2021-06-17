@@ -106,28 +106,45 @@ curl --location --request POST 'http://localhost:4000/account/registerNewAccount
 curl --location --request POST 'http://localhost:4000/account/registerNewAccount' \
 --data-raw ''
 ```
-
-#### Registro con éxito
+## Métodos PUT
+### Método UpdateAccount
+#### Actualización de datos con éxito
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/account/updateAccount' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "AccountId": "86c8fbf6-678a-4f3c-a103-4e7b02e411e6",
+                "Username": "faraonNUEVO",
+                "Email": "nuevocambiado@gmail.com"
+            }'
+```
+#### Actualizar con email duplicado
+```bash
+curl --location --request PUT 'http://localhost:4000/account/updateAccount' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "AccountId": "86c8fbf6-678a-4f3c-a103-4e7b02e411e6",
+                "Username": "faraon",
+                "Email": "zS18012143@estudiantes.uv.mx"
+            }'
 ```
 
-#### Registro con éxito
+### Método BanAccount
+#### Banear con exito
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountId=da43f900-890f-469e-90b3-18cdfacce74b'
 ```
 
-#### Registro con éxito
+#### Cuenta no encontrada
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountId=444'
 ```
 
-#### Registro con éxito
+#### Banear cuenta baneada
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountId=da43f900-890f-469e-90b3-18cdfacce74b'
 ```
-
-#### Registro con éxito
+#### Banear cuenta administrador
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/account/BanAccount?accountId=537a412b-e084-474a-a68d-705982b61802'
 ```
