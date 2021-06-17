@@ -69,58 +69,85 @@ curl --location --request PUT 'http://localhost:4000/publiclibrary/ApproveSong?s
 ```bash
 curl --location --request PUT 'http://localhost:4000/publiclibrary/ApproveSong?songId=cf8341f4-fe14-4761-be66-f24b517e68d3'
 ```
-
-### AcceptSong
-#### Acceptar solicitud
-```bash
-curl --location --request POST 'http://localhost:4000/publiclibrary/uploadGenre' \
---header 'Content-Type: application/json' \
---data-raw '{
-                "Id": "",
-                "Name": "Genero Prueba"
-            }'
-```
-
 ### RejectSong
 #### Rechazar solicitud
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/publiclibrary/RejectSong?songId=cf8341f4-fe14-4761-be66-f24b517e68d3'
 ```
 
-#### Rechazar solicitud aprobada
+#### Negar rechazar solicitud aprobada
 ```bash
-
+curl --location --request PUT 'http://localhost:4000/publiclibrary/RejectSong?songId=f078f4ea-7663-4c78-9141-db5df4d8997a'
 ```
 
 ## Métodos GET
-### AcceptSong
-#### Acceptar solicitud
+### ShowGenre
+#### Mostrar generos
 ```bash
-
+curl --location --request GET 'http://localhost:4000/publiclibrary/SearchGenre'
 ```
-#### Aceptar solicitud rechazada
+### ShowGenre
+#### Mostrar generos
 ```bash
-
-```
-
-### AcceptSong
-#### Acceptar solicitud
-```bash
-curl --location --request POST 'http://localhost:4000/publiclibrary/uploadGenre' \
---header 'Content-Type: application/json' \
---data-raw '{
-                "Id": "",
-                "Name": "Genero Prueba"
-            }'
+curl --location --request GET 'http://localhost:4000/publiclibrary/SearchGenre'
 ```
 
-### RejectSong
-#### Rechazar solicitud
+### ShowAlbum
+#### Mostrar albumes
 ```bash
-
+curl --location --request GET 'http://localhost:4000/publiclibrary/SearchAlbum'
 ```
 
-#### Rechazar solicitud aprobada
+#### Mostrar album especifico
 ```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/SearchAlbum?name=Album'
+```
 
+### ShowMusic
+#### Mostrar metadatos de archivos mp3
+```bash
+curl --location --request POST 'http://localhost:4000/publiclibrary/searchMusic'
+```
+#### Mostrar metadatos de archivo mp3 especifico
+```bash
+curl --location --request POST 'http://localhost:4000/publiclibrary/searchMusic?name=Prueba'
+```
+### ShowSong
+#### Mostrar datos de canciones
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/searchSong'
+```
+#### Mostrar datos de canción especifica
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/searchSong?name=poem'
+```
+
+### ShowPendingSongs
+#### Mostrar solicitudes pendientes
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/showPendingSongs'
+```
+
+### ShowRejectedSongs
+#### Mostrar solicitudes rechazadas
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/showRejectedSongs'
+```
+
+### queryGenreSongs
+#### Mostrar canciones de un genero
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/queryGenreSongs?genreId=5'
+```
+
+### queryAlbumSongs
+#### Mostrar datos de canciones de un album
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/queryAlbumSongs?albumId=f0a8f3a8-8952-46c4-911f-6a7ddb3dccc6'
+```
+
+### queryArtistSongs
+#### Mostrar datos de canciones de un artista
+```bash
+curl --location --request GET 'http://localhost:4000/publiclibrary/queryArtistSongs?artistId=88f96978-6f13-483c-8a46-10b3e4d52962'
 ```
