@@ -14,7 +14,7 @@ curl --location --request POST 'http://localhost:4000/streaming/save?album=album
 ```bash
 curl --location --request POST 'http://localhost:4000/streaming/save?album=albumPrueba' \
 --form '=@"/path/to/file"'
-```bash
+```
 ## Métodos GET
 ### Streaming
 #### Transmitir archivo valido
