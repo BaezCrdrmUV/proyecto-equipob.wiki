@@ -4,11 +4,56 @@
 
 ```bash
 curl --location --request GET 'http://localhost:4000/account/getAccount'
-## CU-U-01: Registrar cuenta
-Prueba de registrar cuenta 
+
 ```
 
+```bash
+curl --location --request GET 'http://localhost:4000/account/getAccount?username=frews'
+```
 
+## Método POST
+### Login 
+Login con administrador
+```bash
+curl --location --request POST 'http://localhost:4000/account/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "Username": "correoAdmin@hotmail.com",
+                "PasswordString": "4105751805"
+}'
+```
+
+Login con Usuario
+```bash
+curl --location --request POST 'http://localhost:4000/account/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "Username": "delmanclen@hotmail.com",
+                "PasswordString": "-5118730917"
+}'
+```
+Passowrd incorrecto
+```bash
+curl --location --request POST 'http://localhost:4000/account/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "Username": "delmanclen@hotmail.com",
+                "PasswordString": "4105751805"
+}'
+```
+
+Usuario no existente
+```bash
+curl --location --request POST 'http://localhost:4000/account/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+                "Username": "ddd",
+                "PasswordString": "dd"
+}'
+```
+
+## CU-U-01: Registrar cuenta
+Prueba de registrar cuenta 
 ```bash
 curl --location --request POST 'http://localhost:4000/account/registerNewAccount' \
 --header 'Content-Type: application/json' \
