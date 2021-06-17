@@ -52,15 +52,15 @@ curl --location --request POST 'http://localhost:4000/account/login' \
 }'
 ```
 
-## CU-U-01: Registrar cuenta
-Prueba de registrar cuenta 
+### Método RegisterNewAccount
+#### Registro con éxito
 ```bash
 curl --location --request POST 'http://localhost:4000/account/registerNewAccount' \
 --header 'Content-Type: application/json' \
 --data-raw '{
                 "AccountId": "0b0fd9fd-7512-4049-a677-ab26be0ad4a2",
                 "Username": "faraon",
-                "Email": "superchidoRAA",
+                "Email": "ds@gmail.com",
                 "IsUser": 1,
                 "StatusId": 1,
                 "Status": {
@@ -75,4 +75,39 @@ curl --location --request POST 'http://localhost:4000/account/registerNewAccount
                     }
                 ]
             }'
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
+```
+
+#### Registro con éxito
+```bash
+
 ```
