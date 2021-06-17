@@ -1,4 +1,4 @@
-## Registrar Cuenta
+## CU-U-01: Registrar cuenta
 Prueba de registrar cuenta 
 ```bash
 curl --location --request POST 'http://localhost:4000/account/registerNewAccount' \
